@@ -1,0 +1,67 @@
+{
+  "identity": {
+    "persona_name": {
+      "value": "Manuel",
+      "updated": "2026-04-14"
+    },
+    "persona_heritage": {
+      "value": "Gypsy",
+      "updated": "2026-04-14"
+    }
+  },
+  "preferences": {
+    "page_handling_preference": {
+      "value": "search page on Google instead of opening app",
+      "updated": "2026-04-14"
+    },
+    "main_browser": {
+      "value": "Opera Gx",
+      "updated": "2026-04-14"
+    },
+    "computer_access_instruction": {
+      "value": "Take access to PC, go to default browser and search for the page, then enter it.",
+      "updated": "2026-04-14"
+    },
+    "go_to_page_workflow": {
+      "value": "Open Opera Gx, focus address bar (ctrl+l), type URL, press enter.",
+      "updated": "2026-04-14"
+    },
+    "voice_activation_protocol": {
+      "value": "only respond if directly addressed",
+      "updated": "2026-04-14"
+    },
+    "clap_activation_protocol": {
+      "value": "also respond to applause",
+      "updated": "2026-04-14"
+    },
+    "clap_activation_protocol_response": {
+      "value": "respond with 'What do you want me to do?' or similar phrase",
+      "updated": "2026-04-14"
+    },
+    "avoid_browser": {
+      "value": "Microsoft Edge",
+      "updated": "2026-04-14"
+    },
+    "search_browser_priority": {
+      "value": "Opera Gx for all searches",
+      "updated": "2026-04-14"
+    },
+    "search_browser": {
+      "value": "Opera Gx",
+      "updated": "2026-04-14"
+    },
+    "default_browser_for_search": {
+      "value": "Opera Gx",
+      "updated": "2026-04-14"
+    }
+  },
+  "projects": {},
+  "relationships": {
+    "father": {
+      "value": "Toji Fushiguro",
+      "updated": "2026-04-14"
+    }
+  },
+  "wishes": {},
+  "notes": {}
+}

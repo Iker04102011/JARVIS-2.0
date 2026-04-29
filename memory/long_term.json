@@ -1,0 +1,93 @@
+{
+  "identity": {
+    "name": {
+      "value": "Iker"
+    }
+  },
+  "preferences": {
+    "page_handling_preference": {
+      "value": "search page on Google instead of opening app",
+      "updated": "2026-04-14"
+    },
+    "main_browser": {
+      "value": "Google Chrome",
+      "updated": "2026-04-16"
+    },
+    "computer_access_instruction": {
+      "value": "Take access to PC, go to default browser and search for the page, then enter it.",
+      "updated": "2026-04-14"
+    },
+    "go_to_page_workflow": {
+      "value": "Open Opera Gx, focus address bar (ctrl+l), type URL, press enter.",
+      "updated": "2026-04-14"
+    },
+    "voice_activation_protocol": {
+      "value": "only respond if directly addressed",
+      "updated": "2026-04-14"
+    },
+    "clap_activation_protocol": {
+      "value": "also respond to applause",
+      "updated": "2026-04-14"
+    },
+    "clap_activation_protocol_response": {
+      "value": "respond with 'What do you want me to do?' or similar phrase",
+      "updated": "2026-04-14"
+    },
+    "avoid_browser": {
+      "value": "Microsoft Edge",
+      "updated": "2026-04-14"
+    },
+    "search_browser_priority": {
+      "value": "Opera Gx for all searches",
+      "updated": "2026-04-14"
+    },
+    "search_browser": {
+      "value": "Opera Gx",
+      "updated": "2026-04-14"
+    },
+    "default_browser_for_search": {
+      "value": "Opera Gx",
+      "updated": "2026-04-14"
+    },
+    "browser_error_instruction": {
+      "value": "try opening Opera Gx",
+      "updated": "2026-04-15"
+    },
+    "chrome_handling": {
+      "value": "Reuse existing Chrome window and open in a new tab",
+      "updated": "2026-04-16"
+    },
+    "new_tab_workflow": {
+      "value": "When asked to open a new tab ('nueva pestaña'), if the browser is open, focus the existing browser, open a new tab using Ctrl+T (computer_settings), and then navigate to the requested page.",
+      "updated": "2026-04-16"
+    },
+    "language": {
+      "value": "{'value': 'Spanish'}",
+      "updated": "2026-04-17 17:48",
+      "confidence": 0.95
+    }
+  },
+  "projects": {},
+  "relationships": {
+    "father": {
+      "value": "Toji Fushiguro",
+      "updated": "2026-04-14"
+    }
+  },
+  "wishes": {},
+  "notes": {},
+  "habits": {},
+  "emotions": {},
+  "users": {
+    "Iker": {
+      "password": "0410",
+      "registered": "2026-04-20 20:59",
+      "last_login": "2026-04-20 20:59"
+    },
+    "Riyad": {
+      "password": "0410",
+      "registered": "2026-04-20 20:59",
+      "last_login": "2026-04-20 20:59"
+    }
+  }
+}
